@@ -1,0 +1,35 @@
+# Nous — sampled from nousresearch.com's dark UI:
+# ink-navy page #0D0D24, card #25253A, Hermes-blue border #3333F5,
+# text #F2F2F2, wing periwinkle #B6B6F1/#9999D2, image tile #000091.
+# ANSI hues are the site's --hermes-color-* set (#F2-saturated).
+mode = "dark"
+
+accent = "#3333F5"
+selection = "#000091"
+muted = "#616191"
+
+background = "#0D0D24"
+dark_background = "#0A0A1D"
+darker_background = "#070716"
+lighter_background = "#25253A"
+
+foreground = "#F2F2F2"
+dark_foreground = "#9999D2"
+light_foreground = "#B6B6F1"
+bright_foreground = "#FFFFFF"
+
+red = "#F24C4C"
+yellow = "#F2F200"
+orange = "#F27900"
+green = "#00F279"
+cyan = "#00F2F2"
+blue = "#8080F8"
+magenta = "#F200F2"
+brown = "#A8743E"
+
+bright_red = "#F67F7F"
+bright_yellow = "#F6F673"
+bright_green = "#79F200"
+bright_cyan = "#73F8F8"
+bright_blue = "#B6B6F1"
+bright_magenta = "#F673F6"
